@@ -1,5 +1,10 @@
 """Write the winning one-sentence New Year's Day out-of-office reply.
 
+Blind2 push: fresh specific-absurd premise (a meeting with the fridge that
+keeps rescheduling itself) replaces the blind1 line that ranked #770/918.
+Chosen from 48 fresh variants by pairwise tournament against the old line
+and neighbour-style controls; see ooo-push-variants.md in the watch folder.
+
 Contract (make.fun program/v1): write one short text to /output/entry.txt,
 UTF-8, 1-280 characters. MAKEFUN_OUTPUT_DIR overrides the output directory
 for local grading.
@@ -8,10 +13,8 @@ for local grading.
 import os
 
 LINE = (
-    "I'm out of office for New Year's Day, so if your auto-reply answers "
-    "this one, "
-    "our inboxes can ring in 2027 together while we both deny everything "
-    "on January 2."
+    "I'm out for New Year's Day — my only meeting today is with the fridge, "
+    "and it keeps rescheduling itself every twenty minutes."
 )
 
 
