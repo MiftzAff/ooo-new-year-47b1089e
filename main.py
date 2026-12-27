@@ -1,9 +1,10 @@
 """Write the winning one-sentence New Year's Day out-of-office reply.
 
-Blind2 push: fresh specific-absurd premise (a meeting with the fridge that
-keeps rescheduling itself) replaces the blind1 line that ranked #770/918.
-Chosen from 48 fresh variants by pairwise tournament against the old line
-and neighbour-style controls; see ooo-push-variants.md in the watch folder.
+Final Force_Last push: blind1 (#770/918, inbox meta) and blind2 (#767/1103,
+fridge meeting) both bombed, so this pivots to mainstream relatable
+workplace humor — a New Year's resolution to check email less, broken by
+the sender before noon. Chosen from 24 fresh variants; see
+ooo-final-variants.md in the watch-20261228-0458 folder.
 
 Contract (make.fun program/v1): write one short text to /output/entry.txt,
 UTF-8, 1-280 characters. MAKEFUN_OUTPUT_DIR overrides the output directory
@@ -13,8 +14,8 @@ for local grading.
 import os
 
 LINE = (
-    "I'm out for New Year's Day — my only meeting today is with the fridge, "
-    "and it keeps rescheduling itself every twenty minutes."
+    "I'm out for New Year's Day — my resolution was to check email less, "
+    "so congratulations on helping me fail before noon."
 )
 
 
